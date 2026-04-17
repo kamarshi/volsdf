@@ -1,10 +1,10 @@
 import sys
 
-sys.path.append('../code')
+sys.path.append('./code')
 import argparse
 import GPUtil
 
-from training.volsdf_train import VolSDFTrainRunner
+from volsdf_train import VolSDFTrainRunner
 
 if __name__ == '__main__':
 

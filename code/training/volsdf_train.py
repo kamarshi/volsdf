@@ -41,8 +41,8 @@ class VolSDFTrainRunner():
             timestamp = kwargs['timestamp']
             is_continue = kwargs['is_continue']
 
-        utils.mkdir_ifnotexists(os.path.join('../',self.exps_folder_name))
-        self.expdir = os.path.join('../', self.exps_folder_name, self.expname)
+        utils.mkdir_ifnotexists(os.path.join('./',self.exps_folder_name))
+        self.expdir = os.path.join('./', self.exps_folder_name, self.expname)
         utils.mkdir_ifnotexists(self.expdir)
         self.timestamp = '{:%Y_%m_%d_%H_%M_%S}'.format(datetime.now())
         utils.mkdir_ifnotexists(os.path.join(self.expdir, self.timestamp))
