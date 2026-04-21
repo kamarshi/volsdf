@@ -26,7 +26,7 @@ class VolSDFTrainRunner():
             self.expname = self.expname + '_{0}'.format(scan_id)
 
         if kwargs['is_continue'] and kwargs['timestamp'] == 'latest':
-            if os.path.exists(os.path.join('../',kwargs['exps_folder_name'],self.expname)):
+            if os.path.exists(os.path.join('./',kwargs['exps_folder_name'],self.expname)):
                 timestamps = os.listdir(os.path.join('../',kwargs['exps_folder_name'],self.expname))
                 if (len(timestamps)) == 0:
                     is_continue = False
